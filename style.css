@@ -329,6 +329,7 @@ footer {
   text-align: center;
   border-top: 1px solid var(--line);
 }
+footer p + p { margin-top: 6px; }
 footer p {
   margin: 0;
   font-family: var(--font-mono);
